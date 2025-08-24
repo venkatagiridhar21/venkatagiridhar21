@@ -1,5 +1,5 @@
 # 💫 About Me:
-# Hi, I'm Yo 👋<br><br>I'm an engineer who enjoys building projects and learning new tech.  <br>I work with **React.js, Next.js, TailwindCSS, MongoDB**, and also explore **AI, automation, and system programming**.<br><br>### What I'm Learning<br>- Full-stack development with React + Next.js  <br>- Databases and DBMS concepts  <br>- AI tools and automation  <br><br>### Some Projects<br>- 🎬 Youtubish – a YouTube-like video sharing app  <br>- 🧩 Tower of Hanoi visualizer in Python  <br>- 🚕 Ride-sharing dispatch simulator  <br><br>---<br><br>🌱 Always learning, always building.
+# Hi, I'm venkatagiridhar21 👋<br><br>I'm an engineer who enjoys building projects and learning new tech.  <br>I work with **React.js, Next.js, TailwindCSS, MongoDB**, and also explore **AI, automation, and system programming**.<br><br>### What I'm Learning<br>- Full-stack development with React + Next.js  <br>- Databases and DBMS concepts  <br>- AI tools and automation  <br><br>### Some Projects<br>- 🎬 Youtubish – a YouTube-like video sharing app  <br>- 🧩 Tower of Hanoi visualizer in Python  <br>- 🚕 Ride-sharing dispatch simulator  <br><br>---<br><br>🌱 Always learning, always building.
 
 
 # 💻 Tech Stack:
